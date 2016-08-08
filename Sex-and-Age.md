@@ -11,6 +11,9 @@
 
 ## Model details:
 
+**Specifics**
+* No time effects assumed for survival.
+
 **Priors**
 * eta.phi: Uniform distribution bound at 0 and 1.
 * p.g: Uniform distribution bound at 0 and 1. 
