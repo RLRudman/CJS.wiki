@@ -9,7 +9,7 @@
 **Assumptions:**
 * All individuals are first caught at age 1 and therefore are of known age at each time step. (If you wish to have individuals first caught at different known ages, then you need to replace the matrix x which specifies the age of an individual at each capture occasion.)
 
-### Model details:
+## Model details:
 **Parameter outputs:**
 * beta: Age-specific survival for each age group.
 * p.t:  Recapture probability with a yearly random effect.
@@ -24,7 +24,7 @@
 * Thinning: 3
 * Chains: 3
 
-### Model outputs and graphs:
+## Model outputs and graphs:
 **Posterior distributions** are given for:
 * beta
 * p.t
